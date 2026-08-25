@@ -1,5 +1,10 @@
 name: Permanent Linux SSH Server
 
+on:
+  schedule:
+    - cron: '0 */6 * * *'  # روشن شدن خودکار هر ۶ ساعت یک‌بار (۲۴/۷)
+  workflow_dispatch:        # استارت دستی با دکمه Run
+
 jobs:
   build:
     runs-on: ubuntu-latest
